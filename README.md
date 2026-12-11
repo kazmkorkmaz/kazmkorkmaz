@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Kazım Korkmaz · Platform Engineer · Debugging life..."/>
+<img src="./banner.svg" width="100%" alt="Kazım Korkmaz · DevOps & Platform Engineer · Debugging life..."/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=$+./debugging_life.sh;%5BOK%5D+Started+as+a+Software+Developer;%5BOK%5D+Evolved+into+a+DevOps+Engineer;%5BRUNNING%5D+Platform+Engineer+🏗️;Life+is+just+another+bug%2C+check+the+logs+🐛)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=$+kubectl+delete+pod+--all+%23+fixed+it+✅;It%27s+not+a+bug%2C+it%27s+an+undocumented+feature+🐛;Have+you+tried+restarting+the+cluster%3F+🔌;I+don%27t+write+code+anymore%2C+I+write+YAML+📜;git+push+--force+%23+what+could+go+wrong%3F+🫠;Works+on+my+machine...+so+we+shipped+the+machine+🐳)](https://git.io/typing-svg)
 
 </div>
 
@@ -34,6 +34,8 @@ spec:
   focus:
     - Internal Developer Platforms
     - Kubernetes & GitOps
+    - Infrastructure as Code
+    - Observability
 status:
   phase: Running
   conditions:
