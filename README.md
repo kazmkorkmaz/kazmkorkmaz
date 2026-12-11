@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./logo.svg" width="260" alt="Kazım Korkmaz octonaut logo"/>
+<img src="./banner.svg" width="100%" alt="Kazım Korkmaz · Platform Engineer · Debugging life..."/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=$+./debugging_life.sh;%5BOK%5D+Started+as+a+Software+Developer;%5BOK%5D+Evolved+into+a+DevOps+Engineer;%5BRUNNING%5D+Platform+Engineer+🏗️;Life+is+just+another+bug%2C+check+the+logs+🐛)](https://git.io/typing-svg)
 
@@ -34,8 +34,6 @@ spec:
   focus:
     - Internal Developer Platforms
     - Kubernetes & GitOps
-    - Infrastructure as Code
-    - Observability
 status:
   phase: Running
   conditions:
