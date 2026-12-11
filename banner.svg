@@ -28,7 +28,7 @@
 
     <!-- text -->
     <text x="50" y="92" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="46" font-weight="700" fill="#00ff9c" letter-spacing="2">KAZIM KORKMAZ</text>
-    <text x="52" y="130" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="21" fill="#e6edf3">Platform Engineer · GitOps · Kubernetes</text>
+    <text x="52" y="130" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="21" fill="#e6edf3">DevOps &amp; Platform Engineer</text>
     <text x="52" y="166" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="19" fill="#8b949e"><tspan fill="#00ff9c">$</tspan> Debugging life...</text>
     <rect x="257" y="151" width="11" height="19" fill="#00ff9c">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
