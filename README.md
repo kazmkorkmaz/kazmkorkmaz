@@ -34,8 +34,6 @@ spec:
   focus:
     - Internal Developer Platforms
     - Kubernetes & GitOps
-    - Infrastructure as Code
-    - Observability
 status:
   phase: Running
   conditions:
