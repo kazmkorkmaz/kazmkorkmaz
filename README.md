@@ -30,7 +30,7 @@ spec:
       image: kazim/engineer:v3.0-platform
       resources:
         requests:
-          tea: "∞" # Turkish çay, tulip glass only 🍵
+          tea: "∞" # Turkish çay only 🍵
   focus:
     - Internal Developer Platforms
     - Kubernetes & GitOps
